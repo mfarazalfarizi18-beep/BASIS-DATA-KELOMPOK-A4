@@ -1,0 +1,11 @@
+﻿kode_jenis,nama_jenis,satuan,deskripsi,status_penerimaan
+JS001,Botol Plastik PET,kg,Botol plastik bening PET,Diterima
+JS002,Plastik Campur,kg,Plastik aneka jenis yang bersih,Diterima
+JS003,Kardus,kg,Kardus kering dan terlipat,Diterima
+JS004,Kertas Putih,kg,Kertas HVS tanpa laminasi,Diterima
+JS005,Koran,kg,Kertas koran bekas,Diterima
+JS006,Kaleng Aluminium,kg,Kaleng minuman aluminium,Diterima
+JS007,Besi,kg,Besi bekas nonberbahaya,Diterima
+JS008,Botol Kaca,kg,Botol kaca utuh,Diterima
+JS009,Tembaga,kg,Kabel atau potongan tembaga,Diterima
+JS010,Minyak Jelantah,liter,Minyak goreng bekas tersaring,Diterima

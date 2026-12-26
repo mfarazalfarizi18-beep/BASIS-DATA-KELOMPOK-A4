@@ -1,0 +1,6 @@
+﻿id_petugas,nama_petugas,nomor_telepon,jabatan,status_petugas
+PTG001,Siti Aminah,081234560001,Koordinator,Aktif
+PTG002,Andi Setiawan,081234560002,Petugas Timbang,Aktif
+PTG003,Rina Marlina,081234560003,Kasir,Aktif
+PTG004,Dedi Kurnia,081234560004,Petugas Timbang,Aktif
+PTG005,Laila Hasanah,081234560005,Administrator,Aktif

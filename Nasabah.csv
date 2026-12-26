@@ -1,0 +1,31 @@
+﻿id_nasabah,nama_nasabah,alamat,nomor_telepon,tanggal_daftar,status_nasabah
+NSB001,Aulia Rahman,Jl. Serpong Utara No. 1,084850959410,2026-01-12,Aktif
+NSB002,Bima Pratama,Jl. Ciputat No. 2,081929068579,2026-01-14,Aktif
+NSB003,Citra Lestari,Jl. Pamulang No. 3,086082530228,2026-04-02,Aktif
+NSB004,Daffa Maulana,Jl. Pondok Aren No. 4,086826309998,2026-01-21,Aktif
+NSB005,Eka Nuraini,Jl. Setu No. 5,085704359442,2026-05-27,Aktif
+NSB006,Fajar Hidayat,Jl. Ciputat Timur No. 6,085199995226,2026-05-23,Aktif
+NSB007,Gita Maharani,Jl. Serpong Utara No. 7,083268739858,2026-04-21,Aktif
+NSB008,Hafiz Akbar,Jl. Ciputat No. 8,088914384907,2026-05-01,Aktif
+NSB009,Intan Permata,Jl. Pamulang No. 9,081649886977,2026-04-24,Aktif
+NSB010,Joko Saputra,Jl. Pondok Aren No. 10,085647919139,2026-02-20,Aktif
+NSB011,Kania Putri,Jl. Setu No. 11,087925726554,2026-02-24,Aktif
+NSB012,Lukman Hakim,Jl. Ciputat Timur No. 12,084272064526,2026-01-18,Aktif
+NSB013,Maya Sari,Jl. Serpong Utara No. 13,083998951516,2026-05-18,Aktif
+NSB014,Naufal Rizki,Jl. Ciputat No. 14,086809376033,2026-04-10,Aktif
+NSB015,Oktavia Dewi,Jl. Pamulang No. 15,081306603234,2026-02-21,Aktif
+NSB016,Putra Ramadhan,Jl. Pondok Aren No. 16,084184098706,2026-04-26,Aktif
+NSB017,Qonita Azzahra,Jl. Setu No. 17,089896759942,2026-05-03,Aktif
+NSB018,Rafi Kurniawan,Jl. Ciputat Timur No. 18,086214805250,2026-02-06,Aktif
+NSB019,Salsaabila Nisa,Jl. Serpong Utara No. 19,081277757983,2026-03-25,Aktif
+NSB020,Tegar Firmansyah,Jl. Ciputat No. 20,082752439700,2026-01-03,Aktif
+NSB021,Ulfa Khairani,Jl. Pamulang No. 21,085947870130,2026-05-20,Aktif
+NSB022,Vino Aditya,Jl. Pondok Aren No. 22,082108945419,2026-04-12,Aktif
+NSB023,Wulan Safitri,Jl. Setu No. 23,081693509467,2026-02-02,Aktif
+NSB024,Xavier Mahendra,Jl. Ciputat Timur No. 24,086542727013,2026-03-12,Aktif
+NSB025,Yasmin Fauziah,Jl. Serpong Utara No. 25,085182142619,2026-01-08,Aktif
+NSB026,Zaki Mubarak,Jl. Ciputat No. 26,084420008609,2026-03-01,Aktif
+NSB027,Anisa Fitri,Jl. Pamulang No. 27,083856909158,2026-04-02,Aktif
+NSB028,Bagas Wicaksono,Jl. Pondok Aren No. 28,087693002209,2026-03-14,Aktif
+NSB029,Nadia Amalia,Jl. Setu No. 29,087352767203,2026-05-27,Tidak Aktif
+NSB030,Reza Pahlevi,Jl. Ciputat Timur No. 30,087721848087,2026-01-22,Tidak Aktif

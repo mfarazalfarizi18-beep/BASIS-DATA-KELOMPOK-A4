@@ -1,0 +1,31 @@
+﻿id_penarikan,nomor_rekening,tanggal_penarikan,jumlah_penarikan,metode_pencairan,status_penarikan,id_petugas,catatan
+PNR0001,REK019,2026-05-08,5000,Tunai,Selesai,PTG005,Penarikan saldo nasabah
+PNR0002,REK011,2026-05-16,5000,Tunai,Selesai,PTG001,Penarikan saldo nasabah
+PNR0003,REK005,2026-06-09,10000,Dompet Digital,Selesai,PTG001,Penarikan saldo nasabah
+PNR0004,REK020,2026-07-30,15000,Tunai,Selesai,PTG001,Penarikan saldo nasabah
+PNR0005,REK011,2026-07-18,15000,Tunai,Selesai,PTG005,Penarikan saldo nasabah
+PNR0006,REK009,2026-05-17,5000,Dompet Digital,Selesai,PTG005,Penarikan saldo nasabah
+PNR0007,REK027,2026-08-19,15000,Transfer Bank,Selesai,PTG001,Penarikan saldo nasabah
+PNR0008,REK017,2026-07-07,5000,Transfer Bank,Selesai,PTG001,Penarikan saldo nasabah
+PNR0009,REK020,2026-08-27,25000,Dompet Digital,Selesai,PTG005,Penarikan saldo nasabah
+PNR0010,REK011,2026-06-01,5000,Dompet Digital,Selesai,PTG001,Penarikan saldo nasabah
+PNR0011,REK024,2026-06-26,25000,Dompet Digital,Selesai,PTG001,Penarikan saldo nasabah
+PNR0012,REK011,2026-08-01,20000,Tunai,Selesai,PTG003,Penarikan saldo nasabah
+PNR0013,REK018,2026-07-02,20000,Tunai,Selesai,PTG005,Penarikan saldo nasabah
+PNR0014,REK024,2026-07-23,25000,Tunai,Selesai,PTG005,Penarikan saldo nasabah
+PNR0015,REK028,2026-07-28,10000,Transfer Bank,Selesai,PTG003,Penarikan saldo nasabah
+PNR0016,REK005,2026-08-04,25000,Dompet Digital,Selesai,PTG003,Penarikan saldo nasabah
+PNR0017,REK008,2026-07-29,5000,Transfer Bank,Selesai,PTG001,Penarikan saldo nasabah
+PNR0018,REK002,2026-06-03,10000,Transfer Bank,Selesai,PTG003,Penarikan saldo nasabah
+PNR0019,REK014,2026-07-20,20000,Transfer Bank,Selesai,PTG005,Penarikan saldo nasabah
+PNR0020,REK025,2026-07-05,25000,Transfer Bank,Selesai,PTG003,Penarikan saldo nasabah
+PNR0021,REK014,2026-06-03,25000,Tunai,Selesai,PTG003,Penarikan saldo nasabah
+PNR0022,REK023,2026-05-09,10000,Dompet Digital,Selesai,PTG001,Penarikan saldo nasabah
+PNR0023,REK015,2026-06-01,25000,Dompet Digital,Selesai,PTG003,Penarikan saldo nasabah
+PNR0024,REK025,2026-08-29,10000,Tunai,Selesai,PTG003,Penarikan saldo nasabah
+PNR0025,REK024,2026-08-08,10000,Transfer Bank,Dibatalkan,PTG001,Penarikan saldo nasabah
+PNR0026,REK004,2026-06-20,5000,Tunai,Ditolak,PTG005,Penarikan saldo nasabah
+PNR0027,REK021,2026-06-14,25000,Tunai,Dibatalkan,PTG003,Penarikan saldo nasabah
+PNR0028,REK009,2026-07-11,15000,Dompet Digital,Ditolak,PTG003,Penarikan saldo nasabah
+PNR0029,REK024,2026-05-06,10000,Transfer Bank,Dibatalkan,PTG001,Penarikan saldo nasabah
+PNR0030,REK005,2026-05-15,5000,Tunai,Diajukan,PTG005,Penarikan saldo nasabah
